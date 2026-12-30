@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Labyrinth architecture</title><desc id="desc">Read-only source catalog feeds a virtual collection index and local browser. Review queue and explicit approval refine the index and bounded retrieval; evaluation holdout stays separate.</desc>
+<defs><marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3.5"><path d="M0 0 7 3.5 0 7Z" fill="#43787d"/></marker></defs>
+<rect width="1200" height="500" rx="16" fill="#f1f6f7"/>
+<text x="38" y="50" font-family="Arial,sans-serif" font-weight="bold" font-size="29" fill="#153747">Labyrinth · local-first design</text>
+<text x="40" y="80" font-family="Arial,sans-serif" font-size="16" fill="#53737d">Synthetic demonstration — no operational archive content</text>
+<g font-family="Arial,sans-serif">
+<g fill="#fff" stroke="#8ba9ae" stroke-width="1.5">
+<rect x="40" y="115" width="235" height="93" rx="10"/><rect x="330" y="115" width="235" height="93" rx="10"/><rect x="620" y="115" width="235" height="93" rx="10"/><rect x="910" y="115" width="250" height="93" rx="10"/>
+<rect x="330" y="285" width="235" height="93" rx="10"/><rect x="620" y="285" width="235" height="93" rx="10"/><rect x="910" y="285" width="250" height="93" rx="10"/>
+<rect x="40" y="285" width="235" height="93" rx="10" stroke-dasharray="5 4"/>
+</g>
+<g fill="#174755" font-size="19" font-weight="bold">
+<text x="58" y="148">Archive files</text><text x="348" y="148">Read-only catalog</text><text x="638" y="148">Collection index</text><text x="928" y="148">Loopback viewer</text>
+<text x="348" y="318">Review preview</text><text x="638" y="318">Pending suggestions</text><text x="928" y="318">Explicit human review</text><text x="58" y="318">Evaluation holdout</text>
+</g>
+<g fill="#3f6570" font-size="14">
+<text x="58" y="174">Unchanged originals</text><text x="58" y="191">Read access only</text>
+<text x="348" y="174">Paths, timestamps, hashes</text><text x="348" y="191">Generation and scope</text>
+<text x="638" y="174">Virtual labels and facets</text><text x="638" y="191">Cache and grouping</text>
+<text x="928" y="174">Search, filter and preview</text><text x="928" y="191">No archive edits</text>
+<text x="348" y="344">Balanced / uncertain / random</text><text x="348" y="361">Metadata only, before inference</text>
+<text x="638" y="344">Optional model or test double</text><text x="638" y="361">Evidence-based proposals</text>
+<text x="928" y="344">Approved or rejected labels</text><text x="928" y="361">Bounded retrieval, not training</text>
+<text x="58" y="344">Reserved separately</text><text x="58" y="361">Read-only evaluation</text>
+</g>
+<g fill="none" stroke="#43787d" stroke-width="2.5" marker-end="url(#arrow)">
+<path d="M275 161H330"/><path d="M565 161H620"/><path d="M855 161H910"/><path d="M737 208V245H448V285"/>
+<path d="M565 332H620"/><path d="M855 332H910"/><path d="M330 332H275"/>
+<path d="M1036 285V248H757V208"/>
+<path d="M1036 378V426H737V378"/>
+</g>
+<text x="828" y="257" fill="#43787d" font-size="12">approved labels applied on rebuild</text>
+<text x="760" y="446" fill="#43787d" font-size="13">bounded approved-example feedback</text>
+</g>
+</svg>

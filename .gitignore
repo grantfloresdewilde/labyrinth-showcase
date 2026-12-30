@@ -1,0 +1,7 @@
+.demo/
+__pycache__/
+*.py[cod]
+*.sqlite3*
+*.db*
+.venv/
+.DS_Store

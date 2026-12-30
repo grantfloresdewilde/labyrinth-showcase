@@ -1,0 +1,101 @@
+{
+  "teams": [
+    {
+      "id": "mechanical",
+      "name": "Mechanical",
+      "collections": [
+        {
+          "id": "structures",
+          "name": "Structures",
+          "pattern": "structures?"
+        },
+        {
+          "id": "power-module",
+          "name": "Power module",
+          "pattern": "powermodule|power[ _-]+module|modules?"
+        },
+        {
+          "id": "enclosures",
+          "name": "Enclosures",
+          "pattern": "enclosures?|housings?"
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "name": "Electrical",
+      "collections": [
+        {
+          "id": "distribution",
+          "name": "Power distribution",
+          "pattern": "distribution|power[ _-]+distribution"
+        },
+        {
+          "id": "wiring",
+          "name": "Wiring",
+          "pattern": "wiring|harnesses?"
+        },
+        {
+          "id": "software",
+          "name": "Software",
+          "pattern": "software|firmware"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "name": "Operations",
+      "collections": [
+        {
+          "id": "documentation",
+          "name": "Documentation",
+          "pattern": "documentation|manuals?"
+        },
+        {
+          "id": "finance",
+          "name": "Finance",
+          "pattern": "finance|budgets?"
+        },
+        {
+          "id": "cost",
+          "name": "Cost analysis",
+          "pattern": "cost[ _-]+analysis"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing",
+      "pattern": "manufacturing|machining|fixtures?|tooling"
+    },
+    {
+      "id": "testing",
+      "name": "Testing",
+      "pattern": "testing|simulation|test[ _-]+data|bench[ _-]+test"
+    }
+  ],
+  "purposes": [
+    {
+      "id": "purpose:analysis",
+      "name": "Analysis",
+      "pattern": "analysis|simulation"
+    },
+    {
+      "id": "purpose:report",
+      "name": "Reports",
+      "pattern": "reports?"
+    },
+    {
+      "id": "purpose:training",
+      "name": "Training",
+      "pattern": "training|tutorials?"
+    },
+    {
+      "id": "purpose:planning",
+      "name": "Planning",
+      "pattern": "planning|schedules?"
+    }
+  ]
+}
