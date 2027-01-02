@@ -8,6 +8,8 @@ Finding a useful design file should not depend on knowing its original folder lo
 
 ![Data flow of the synthetic demonstration](docs/architecture.svg)
 
+*Architecture diagram of the fictional dataset workflow, not a browser screenshot.*
+
 ## Run locally
 
 Requirements: Python 3.10+ with SQLite, on a system where loopback servers are permitted. The browser demo needs no AI model or third-party Python packages. Optional thumbnail rendering can use Pillow; native review windows require Tkinter and a graphical desktop.
@@ -40,4 +42,8 @@ See [architecture](docs/architecture.md) for the data flow and tradeoffs.
 
 Source snapshot derived from Labyrinth v0.8.1, adapted for a standalone synthetic example. Actual private archive data, historical Git commits, organizational labels, credential/configuration values, and deployment details are not included. The fictional demo is illustrative, not a performance benchmark. Unit-test output and exact validation scope are recorded in [verification](docs/verification.md).
 
-Portfolio presentation by Grant Flores-DeWilde; AI-assisted development and documentation. No open-source license has been selected for this portfolio edition.
+The December 30, 2026 loopback HTTP smoke checks passed; graphical browser click-through remains unverified. The next validation step is to exercise search, collection navigation, document preview and duplicate details in a browser using only the generated fictional dataset, then capture the verified demo views.
+
+Portfolio presentation by Grant Flores-DeWilde; AI-assisted development and documentation. [Engineering portfolio](https://grantfloresdewilde.github.io/).
+
+No open-source license has been selected for this portfolio edition.
